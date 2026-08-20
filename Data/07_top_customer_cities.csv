@@ -1,0 +1,21 @@
+customer_city,customer_state,delivered_orders,unique_customers,product_revenue,avg_order_value
+sao paulo,SP,15045,14528,1859556.83,123.6
+rio de janeiro,RJ,6601,6361,955573.97,144.76
+belo horizonte,MG,2697,2606,346039.04,128.31
+brasilia,DF,2071,2013,295814.72,142.84
+curitiba,PR,1489,1434,205999.33,138.35
+campinas,SP,1406,1363,184657.87,131.34
+porto alegre,RS,1342,1292,182319.55,135.86
+salvador,BA,1188,1154,173273.05,145.85
+guarulhos,SP,1144,1111,139008.19,121.51
+niteroi,RJ,825,788,115890.26,140.47
+sao bernardo do campo,SP,911,881,102514.23,112.53
+santos,SP,700,680,98349.4,140.5
+goiania,GO,660,641,96547.85,146.28
+fortaleza,CE,618,609,93269.67,150.92
+santo andre,SP,777,750,89380.83,115.03
+recife,PE,593,571,85186.33,143.65
+florianopolis,SC,556,535,84043.85,151.16
+osasco,SP,724,697,80820.34,111.63
+jundiai,SP,549,532,80398.04,146.44
+belem,PA,428,418,78002.75,182.25
